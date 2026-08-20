@@ -4,6 +4,7 @@
   * [Home](Home)
 * **Flujos de Trabajo**
   * [Gitflow Workflow](Gitflow-Workflow)
+  * [Conventional Commits y PRs](Conventional-Commits)
   * [Comandos Basicos de Git](Comandos-Basicos-Git)
 * **Desarrollo**
   * [Arquitectura](Arquitectura) *(Proximamente)*
