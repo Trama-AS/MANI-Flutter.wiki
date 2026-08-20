@@ -18,17 +18,7 @@ Gitflow es un modelo estricto de gestion de ramas disenado en torno al ciclo de 
 
 Gitflow divide las ramas en dos categorias principales: **Ramas Principales (Historicas)** y **Ramas de Soporte (Temporales)**.
 
-```
-       [hotfix/1.0.1]
-          /        \
-[main] --*----------*--------------------------------* (v1.1.0)
-          \        /                                /
-           \      /   [release/1.1.0]              /
-            \    /       /           \            /
-[develop] ---*--*-------*-------------*----------*---
-              \        /               \        /
-  [feature/A]  *------*    [feature/B]  *------*
-```
+![Estructura general de ramas historicas main y develop](https://dam-cdn.atl.orangelogic.com/AssetLink/3we6dfk04vp4y2f0f2188t6j13n4424h.svg)
 
 ### 2.1 Ramas Principales (Historicas)
 
@@ -82,7 +72,9 @@ git push -u origin develop
 
 ### 3.2 Ciclo de Vida de una Rama Feature
 
-Las ramas `feature` contienen el desarrollo de funcionalidades individuales. Cada nueva caracteristica debe residir en su propia rama aislada.
+Las ramas `feature` contienen el desarrollo de funcionalidades individuales. Cada nueva caracteristica debe residir en su propia rama aislada y nacer siempre desde `develop`.
+
+![Diagrama de ramas Feature](https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg)
 
 #### A. Creacion de la Feature
 ```bash
@@ -112,7 +104,7 @@ git push -u origin feature/login-autenticacion
 #### D. Finalizacion e Integracion
 Una vez aprobado el Pull Request, la rama se integra en `develop` y se elimina la rama local y remota:
 ```bash
-# Opcional si se realiza manualmente mediante CLI:
+# Integracion manual mediante CLI (si no se realiza directamente via GitHub PR merge):
 git checkout develop
 git pull origin develop
 git merge --no-ff feature/login-autenticacion
@@ -131,6 +123,8 @@ git push origin --delete feature/login-autenticacion
 ### 3.3 Ciclo de Vida de una Rama Release
 
 Cuando `develop` ha acumulado suficientes funcionalidades para un lanzamiento planificado, se genera una rama `release`.
+
+![Diagrama de ramas Release](https://dam-cdn.atl.orangelogic.com/AssetLink/le16ot34d0e862mba18e7j7i502585eb.svg)
 
 * **Permitido en release:** Pruebas de aceptacion, correcciones de errores menores surgidos de la estabilizacion, actualizacion de numero de version en `pubspec.yaml` y redaccion de notas de lanzamiento (`CHANGELOG.md`).
 * **Prohibido en release:** Incorporar nuevas funcionalidades o cambios de arquitectura de gran envergadura.
@@ -178,6 +172,8 @@ git push origin --delete release/v1.0.0
 
 Las ramas de mantenimiento urgente (`hotfix`) son las unicas ramas de soporte que se derivan directamente de `main`. Permiten solucionar un error critico de produccion sin tener que esperar a la siguiente release programada ni arrastrar cambios en desarrollo de `develop`.
 
+![Diagrama de ramas Hotfix](https://dam-cdn.atl.orangelogic.com/AssetLink/t8b1bnptx6bn40wc43g83j02u5b61064.svg)
+
 #### A. Creacion del Hotfix
 ```bash
 git checkout main
@@ -220,7 +216,7 @@ git push origin --delete hotfix/v1.0.1
 
 ---
 
-## 4. Diagrama Visual del Flujo Gitflow
+## 4. Diagrama Visual del Flujo Completo
 
 ```mermaid
 gitGraph

@@ -13,6 +13,8 @@ Git administra los archivos a traves de tres areas principales en el entorno loc
 3. **Repositorio Local (Local Repository):** Historial permanente de confirmaciones (commits) almacenado localmente en el directorio `.git`.
 4. **Repositorio Remoto (Remote Repository):** Version del proyecto alojada en un servidor compartido (GitHub).
 
+![Estados de preparacion y confirmacion de cambios en Git](https://dam-cdn.atl.orangelogic.com/AssetLink/7e8edfi01sepid8h42rvet12826hit6x.svg)
+
 ---
 
 ## 2. Configuracion Inicial de Usuario
@@ -66,6 +68,8 @@ git commit --amend
 ```
 
 ### 3.3 Gestion de Ramas (Branching)
+
+![Aislamiento y bifurcacion de ramas en Git](https://dam-cdn.atl.orangelogic.com/AssetLink/t6mv38ub0shhig70ptw2570lt8jk75v5.svg)
 
 ```bash
 # Listar todas las ramas locales
