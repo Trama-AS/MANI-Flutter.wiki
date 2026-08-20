@@ -42,5 +42,3 @@ Con el fin de preservar la precision, legibilidad y utilidad de esta documentaci
 
 ### 5. Versionado y Colaboracion
 * La Wiki de GitHub funciona como un repositorio Git independiente. Se recomienda clonarla localmente para revisiones extensas y realizar commits con mensajes descriptivos.
-
-
