@@ -8,6 +8,6 @@
   * [Conventional Commits y PRs](Conventional-Commits)
   * [Comandos Basicos de Git](Comandos-Basicos-Git)
 * **Desarrollo**
-  * [Arquitectura](Arquitectura) *(Proximamente)*
+  * [Arquitectura](Arquitectura)
   * [Pruebas y Calidad](Pruebas-y-Calidad) *(Proximamente)*
   * [Despliegue y CI/CD](Despliegue-y-CICD)

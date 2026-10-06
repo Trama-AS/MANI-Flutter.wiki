@@ -12,7 +12,7 @@ El proposito de esta Wiki es centralizar los lineamientos de arquitectura, direc
 2. [Gitflow Workflow](Gitflow-Workflow): Metodologia oficial de ramificacion (branching model), gestion del ciclo de vida de versiones (`main`, `develop`, `feature`, `release`, `hotfix`), comandos paso a paso y reglas de integracion.
 3. [Conventional Commits y Pull Requests](Conventional-Commits): Estandar obligatorio para la redaccion de confirmaciones (Conventional Commits v1.0.0), ambitos, breaking changes y protocolo de creacion y revision de Pull Requests (PRs).
 4. [Comandos Basicos de Git](Comandos-Basicos-Git): Guia de referencia para la configuracion inicial, estados de archivos, comandos fundamentales y resolucion basica de conflictos.
-5. [Arquitectura y Estructura del Proyecto](Arquitectura): *(En construccion)*
+5. [Arquitectura y Estructura del Proyecto](Arquitectura): Definición del rol como cliente Frontend en la arquitectura SOA, integración con NGINX API Gateway (`MANI-APIGateway`), enrutamiento hacia microservicios (`Node`, `Java`, `.NET`) y Clean Architecture.
 6. [Estrategia de Pruebas y Calidad](Pruebas-y-Calidad): *(En construccion)*
 7. [Guia de Despliegue y CI/CD](Despliegue-y-CICD): Arquitectura del pipeline de GitHub Actions, validaciones en Pull Requests, proteccion activa de rama (Rulesets), empaquetado Docker en GitHub Packages (GHCR) y generacion automatizada de Releases.
 
