@@ -45,9 +45,11 @@ flowchart TD
 
 Cada solicitud originada desde el cliente frontend debe respetar las siguientes convenciones:
 
-1. **Autenticación (JWT):**
+1. **Autenticación (JWT emitido por Supabase Auth):**
+   * **Supabase Auth:** Actúa como Proveedor de Identidad (IdP). Tras `signInWithPassword()`, entrega al cliente un **JWT firmado** con claims de `sub` (usuario), `tenant_id` y `user_role`.
+   * **Canalización hacia el Gateway (ADR-0027):** Flutter no invoca PostgREST ni Storage directamente. Toda petición REST al API Gateway adjunta dicho token portador:
    ```http
-   Authorization: Bearer <TOKEN_DE_SESION>
+   Authorization: Bearer <TOKEN_JWT_DE_SESION>
    ```
 2. **Trazabilidad Distribuida (Correlation ID):**
    ```http
